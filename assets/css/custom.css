@@ -1,0 +1,1235 @@
+.demo-features-wrap>ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.demo-features-wrap>ul>li {
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .demo-features-wrap>ul>li {
+        width: 33.33333%;
+    }
+}
+
+@media (max-width: 520px) {
+    .demo-features-wrap>ul>li {
+        width: 50%;
+    }
+}
+
+.demo-feature {
+    margin: 0 10px 60px 10px;
+}
+
+.df-icon {
+    display: inline-flex;
+    width: 120px;
+    height: 120px;
+    background-color: #2c2c2c;
+    font-weight: 600;
+    color: #FFF;
+    justify-content: center;
+    align-items: center;
+    border-radius: 120px;
+}
+
+.df-icon svg {
+    fill: #FFF;
+}
+
+.df-title {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.color-orange {
+    color: #A4593D !important;
+}
+
+.f-brd {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin: 0 10px
+}
+
+.m-auto {
+    margin: auto !important
+}
+
+.brd-bottom {
+    border-bottom: 1px dashed #fff;
+    display: inline-block;
+}
+
+.brd-bottom2 {
+    border-bottom: 1px dashed #a4593d;
+    display: inline-block;
+}
+
+.background-grey {
+    background: #121212
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 8px;
+}
+
+tr:nth-child(odd) {
+    background-color: #121212;
+}
+
+
+/* The Modal (background) */
+
+.modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 100px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 80%;
+}
+
+
+/* The Close Button */
+
+.close {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal2 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content2 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close2 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close2:hover,
+.close2:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal3 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content3 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close3 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close3:hover,
+.close3:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal4 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content4 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close4 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close4:hover,
+.close4:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal5 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content5 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close5 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close5:hover,
+.close5:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal6 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content6 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close6 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close6:hover,
+.close6:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal7 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content7 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close7 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close7:hover,
+.close7:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal8 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content8 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close8 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close8:hover,
+.close8:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal9 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content9 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close9 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close9:hover,
+.close9:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal10 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content10 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close10 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close10:hover,
+.close10:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal11 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content11 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close11 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close11:hover,
+.close11:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal12 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content12 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close12 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close12:hover,
+.close12:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal13 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content13 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close13 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close13:hover,
+.close13:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal14 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content14 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close14 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close14:hover,
+.close14:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal15 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content15 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close15 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close15:hover,
+.close15:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal16 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content16 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close16 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close16:hover,
+.close16:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal17 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content17 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close17 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close17:hover,
+.close17:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal118 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content118 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close118 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close118:hover,
+.close118:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal119 {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content119 {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close119 {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close119:hover,
+.close119:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* The Modal (background) */
+
+.modal120_new {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 150px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+
+.modal-content120_new {
+    background-color: #000;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #A4593D;
+    width: 85%;
+}
+
+
+/* The Close Button */
+
+.close120_new {
+    color: #aaaaaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close120_new:hover,
+.close120_new:focus {
+    color: #A4593D;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.text-justify {
+    text-align: justify
+}
+
+
+/* google translate */
+
+#google_translate_element {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.translate {
+    bottom: 15px;
+    left: 15px;
+    width: 50px;
+    height: 50px;
+    background-color: #a45a40;
+    overflow: hidden;
+    border-radius: 50%;
+    display: -ms-grid;
+    display: grid;
+    place-content: center;
+    cursor: pointer;
+    -webkit-box-shadow: 0 0 12px rgb(0 0 0 / 8%);
+    box-shadow: 0 0 12px rgb(0 0 0 / 8%);
+    z-index: 1000;
+}
+
+.translate i {
+    color: #fff;
+    font-size: 24px;
+}
+
+.goog-te-combo {
+    height: 40px;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.table td,
+.table th {
+    padding: 12px;
+    vertical-align: middle !important;
+    border: 1px solid #dee2e6;
+    text-align: center;
+    color: #fff;
+    line-height: 15px;
+}
+
+.packing_table {
+    overflow-x: auto;
+}
